@@ -1,0 +1,10 @@
+{
+  "_comment": "Starting bands for a general long-form personal-brand article, for people who do not yet have three pieces of their own to profile. Derived by averaging a published writer's retrospective and forward-looking work, then widening. Replace this as soon as you can: python3 measure.py --profile your1.md your2.md your3.md",
+  "words": [1200, 2600],
+  "sentence": [18, 23],
+  "para": [35, 55],
+  "hedge": [7, 16],
+  "intens": [4, 10],
+  "questions": [1, 7],
+  "named": 12
+}
