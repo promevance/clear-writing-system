@@ -2,59 +2,56 @@
 
 Get an AI to write long-form articles that sound like you, and do not read as AI.
 
-Not a set of prompts. A method: measure writing you admire, hand the AI those numbers instead of letting it use its defaults, and score what comes back.
+Not a set of prompts. A method: give your material a shape, make the AI show you its structure before it writes, and score what comes back against real numbers.
 
 ## Why this exists
 
-Ask an AI for an article and it writes to an average, because it has read everything and produces the middle of everything. Asking for "a more conversational tone" does not fix it, because tone is the surface. What makes writing recognisably one person's is structural, and structure can be measured.
+Ask an AI for an article and it writes to an average, because it has read everything and produces the middle of everything. Asking for "a more conversational tone" does not fix it, because tone is the surface. What makes writing recognisably one person's is structural, and structure can be chosen, checked and measured.
 
 ## What is in here
 
 | File | |
 |---|---|
-| `THE-SYSTEM.md` | The method and the craft rules. Read this first. |
+| `THE-SYSTEM.md` | The method, the six article shapes, and the craft rules. Read this first. |
 | `PROMPT.md` | Paste this into ChatGPT, Claude, Gemini or anything else. |
-| `measure.py` | Profiles your writing, then scores drafts against it. No dependencies. |
+| `measure.py` | Scores a draft. Later, profiles your own writing so it scores against you. |
 | `default-benchmark.json` | Sensible starting numbers, used automatically if you have nothing of your own yet. |
 
-## No benchmark yet? It still works.
+## Start honestly
 
-If you are starting a personal brand you probably do not have three articles you are proud of, and may never have thought about what a "reference piece" is. Fine. Run it and the shipped default takes over:
+**If you can already talk your way through an idea** — beginning, middle, point, roughly in order — your transcript is most of an article already and the AI mainly tidies it.
 
-```
-python3 measure.py draft.md
-```
+**If you cannot, yet** — your thoughts come out tangled, or you start in the middle, or you circle the same point four times — that is the normal starting place. It does mean you must not let an AI simply clean up your recording, because a tidied ramble is still a ramble. Pick a shape first, and make the AI agree a structure with you before it writes anything. Both steps are in `THE-SYSTEM.md`.
 
-Everything else in here, the craft rules, the words to strip, the three stages, is the same for everyone. Build your own numbers later, once you have written a few things you like.
+**If English is not your first language** — record in whatever language or mix you think in, and say which. The AI carries your meaning into clear English while keeping your rhythm. You are removing machine-flatness, not accent.
 
-## Forty minutes, once
+## The loop
 
 ```
-# 1. Pick three pieces you would be proud to have written.
-#    Skip this if you have none. The default covers you.
+1. Pick one of the six shapes.             THE-SYSTEM.md, Step 1
+2. Talk it out. Say the names and numbers aloud.
+3. Make it find the spine and show you, BEFORE it writes.
+4. Draft. Your content is sacred, your order is not.
+5. Cut the second article into the comments.
+6. python3 measure.py draft.md
+```
 
+It runs out of the box. No setup, no benchmark of your own needed to start.
+
+## Later, when you have three pieces you are proud of
+
+```
 python3 measure.py --profile best1.md best2.md best3.md
-
-# 2. Paste PROMPT.md into your AI, with your numbers filled in.
-#    Attach the three pieces as files.
-
-# 3. Record a voice note about something you actually want to say.
-#    Transcribe it. Send it.
-
-# 4. Score what comes back.
-
 python3 measure.py draft.md --mode mine
 ```
 
-Then every article after that is a voice note and one message.
+Now it is aiming at you instead of at a reasonable middle. Do not attempt this on day one: you will not have the pieces, and borrowing someone else's numbers too early just makes you a copy of them.
 
-## A note on profiling
-
-Profile pieces of the same kind. Mixing a retrospective essay with a forward-looking one averages two different registers and gives you bands that fit neither. If you write both, build two benchmarks.
+Profile pieces of the same kind. Mixing a retrospective essay with a forward-looking one averages two different registers and gives you bands that fit neither.
 
 ## The three rules that matter most
 
-**Your transcript is the draft, not source notes.** If the AI hands back something shorter than what you dictated, it summarised you. Reject it. That is the single most common failure and the hardest one to see, because the result reads perfectly well.
+**Your content is sacred, your order is not.** Nothing you said may be silently dropped, softened or made vaguer. But the sequence can move, because you were talking and talking wanders. Ask it to tick off every idea in your transcript against the draft; anything unticked was dropped and you should have been told.
 
 **Build the argument, then stop short of the conclusion.** Readers are far more convinced by something they worked out than by something they were told, and they remember it as partly theirs.
 

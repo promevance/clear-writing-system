@@ -10,84 +10,200 @@ Ask any AI to write an article and it writes to an average. It has read everythi
 
 Most advice about this tells you to ask for a different tone. That does not work, because tone is the surface. What makes writing recognisably one person's is structural: how long their sentences run, how they open, whether they hedge, where they put the conclusion, what they refuse to spell out.
 
-So this system does two things.
-
-**It gives the AI a target that is not the average.** Instead of asking for "a conversational tone", you hand it a piece of writing you admire, measured, and tell it to hit those numbers.
-
-**It gives you a rubric you can score.** When the draft comes back you check it against the numbers rather than squinting at it and feeling vaguely dissatisfied.
-
-The whole thing takes about forty minutes to set up once, and then every article after that is a voice note and one prompt.
+So this system does three things. It gives you a **shape** to pour your material into. It gives the AI a **target** that is not the average. And it gives you a **rubric** you can score, so that when a draft comes back you check it against something rather than squinting at it and feeling vaguely dissatisfied.
 
 ---
 
-## Step 1: Choose your benchmark
+## Be honest about where you are starting
 
-A benchmark is just **three pieces of writing you would be proud to have written**, which you measure so the AI has something real to aim at instead of its own defaults.
+This matters, because the right workflow is different for each.
 
-They can be your own best work, which is the strongest option. They can be writing by someone whose voice you want to learn from. They can be a mix. They should be the same *kind* of writing you intend to produce, because an essay benchmark will not help you write a newsletter.
+**You can already talk your way through an idea.** You open your mouth, and roughly in order out comes a beginning, a middle and a point. If that is you, your transcript is already most of an article and the AI's job is mainly to tidy it. Use the full process below but you will lean on Step 3 lightly.
 
-### If you do not have three pieces yet
+**You cannot, yet.** You know things worth saying but they come out tangled, or you start in the middle, or you circle the same point four times. This is the normal starting place and it is not a problem. It does mean you must **not** let an AI simply clean up your transcript, because a tidied ramble is still a ramble. You need Steps 1 and 3, and you need them before anything is written.
 
-Most people starting a personal brand do not, and that is fine. **The system ships with a default and works out of the box.**
+**English is not your first language.** Record in whatever language or mix of languages you think in. Tell the AI which. Its job is to carry your meaning into clear English while keeping your rhythm, not to turn you into a textbook. You are allowed to sound like someone from where you are from. What you are removing is machine-flatness, not accent.
+
+---
+
+## Step 1: Pick a shape
+
+An article needs a structure, and if you do not choose one the AI will choose the generic one: introduction, three points, conclusion. That shape is the single loudest signal that a machine wrote something.
+
+Pick one of these instead. Each says what to open with, what order the parts go in, and where the point sits.
+
+### 1. The Reversal
+*Someone said X. You see it differently.*
+
+- Open with the thing you disagreed with, and who said it. Name them generously.
+- Concede what is right about their version. Do this properly, not as a feint.
+- Walk through the history or evidence they missed.
+- Give your reading of it.
+- Close by crediting the other side.
+
+Best when you have a genuine disagreement and no desire to humiliate anyone.
+
+### 2. The Walk-Through
+*How this came to be.*
+
+- Open on a scene from the beginning. A year, a place, a person.
+- Go forward in order. One stage at a time: what people tried, what happened.
+- Keep the stages concrete. Names, figures, dates.
+- Stop when the pattern is obvious. **Do not name the pattern.**
+
+The most reliable shape there is, because chronology does the structural work for you.
+
+### 3. The Receipt
+*You called it. Here is the proof. Here is the next call.*
+
+- Open on the moment you said it.
+- Show the proof. A screenshot, a dated post, a quote.
+- Say honestly what you did with being right, including where it did not help.
+- Make the new call.
+- Close with an invitation rather than a prediction.
+
+Needs real evidence of the old call. Without it the shape collapses.
+
+### 4. The Lesson From the Mess
+*This went wrong and here is what it cost.*
+
+- Open at the moment it broke.
+- Back up and show how you got there.
+- Say what you actually lost. Money, years, relationships. Be specific or do not use this shape.
+- What you would do differently.
+- **No moral.** Let the reader draw it.
+
+The most powerful shape and the easiest to ruin, by flinching at the specifics or by ending with a lesson.
+
+### 5. The Forecast
+*Where this is going.*
+
+- Open on a specific recent thing that set you thinking.
+- Explain why the current arrangement exists at all, from the ground up.
+- Show what is removing the reason it exists.
+- Say what replaces it.
+- Close with a question to the reader.
+
+A forecast has no past evidence to lean on, so it leans on reasoning. Build that reasoning in full or the piece is just opinion.
+
+### 6. The Teardown
+*Why this thing works.*
+
+- Open with the thing, and the surprising part about it.
+- Strip it to the basic problem it solves.
+- What everyone else did about that problem.
+- What this one did differently.
+- Close on the principle, unstated.
+
+### Not sure which?
+
+Answer this: **are you telling me what happened, or what is going to happen?** Shapes 1 to 4 and 6 are the first. Shape 5 is the second. That choice also changes your targets later, so make it before you record.
+
+---
+
+## Step 2: Talk it out
+
+Record a voice note. Do not write a script, because the point of speaking is that you say things you would never type.
+
+If you struggle to start, answer these out loud, in any order, and let yourself wander:
+
+1. What happened? Tell it like you would tell a friend.
+2. Who was involved? Use their names.
+3. What were the numbers? Dates, amounts, how long.
+4. What did you think at the time, and were you right?
+5. What do you think now?
+6. What do you want the reader to walk away believing?
+
+That last question is the one most people skip, and it is the one the AI needs most.
+
+**Say the specifics out loud.** The figures, the names, the dates. If they are not in the recording, they will not be in the article, and an AI that invents them will eventually embarrass you in public.
+
+Transcribe it. Your phone can do this, or the AI can.
+
+---
+
+## Step 3: Make it find the spine before it writes a word
+
+This is the step everyone skips and it is the one that decides whether the article works.
+
+Before any drafting, send the transcript and ask for four things:
+
+> Read this transcript. Before writing anything, tell me:
+> 1. What this piece is actually about, in one sentence.
+> 2. The order the material should go in, as a list of blocks, and where that differs from the order I said it in.
+> 3. Anything I mentioned that belongs in a different article.
+> 4. Anything missing that the piece needs, that only I can supply.
+
+Then read what comes back and argue with it.
+
+This is where the work happens. If the AI's one-sentence summary is not what you meant, you have found the problem before wasting a draft. If it proposes an order you dislike, say so and say why. If it asks for a figure you did not give, go and find it.
+
+Only when you agree on the spine do you let it write.
+
+**Why this step exists:** an AI is good at finding structure in a mess and bad at knowing which mess is yours to keep. Doing it in the open means you approve the structure rather than inheriting it, and after five or six articles you will start to see the shape yourself while you are still talking.
+
+---
+
+## Step 4: The draft
+
+Now it writes, to the shape you agreed.
+
+**The rule: your content is sacred, your order is not.**
+
+This is the balance. Nothing you said may be silently dropped, softened, or made vaguer. Every name, figure, date and blunt sentence survives. But the sequence can move, because you were talking, and talking wanders.
+
+What this means in practice:
+
+- Ideas may be reordered. Tell me what moved and why.
+- Nothing may be deleted without telling me. If something does not fit, say so and I decide.
+- No fact may become vaguer. "The project failed and cost me a year" does not become "the project faced challenges."
+- No fact may be invented. Missing something? Ask or leave a gap.
+
+**On length.** If you are a structured speaker, a draft shorter than your transcript usually means it summarised you, and that is a failure. If you ramble, shorter is often correct, because repetition is being removed rather than content. The honest test is not word count but this: **ask it to list every distinct idea in your transcript and tick off where each one landed.** Anything unticked was dropped, and you should have been told.
+
+---
+
+## Step 5: The cut
+
+Most first drafts contain two articles. Ask which threads compete with the one subject, and have it show you the version without them.
+
+Where does the cut material go? Post it as a comment under your own article. Readers who want it will find it, the piece stays focused, and you lose nothing. This is better than deleting and better than keeping.
+
+## Step 6: Score it
 
 ```
 python3 measure.py draft.md
 ```
 
-With no benchmark of your own, that scores against `default-benchmark.json`: a general band for long-form personal writing, built by averaging a published writer's retrospective and forward-looking work and then widening it. It is not anyone's voice. It is a sane middle that will keep you out of the obvious AI traps while you find your own.
-
-**Then replace it.** The fastest route to a benchmark of your own is to write three pieces using the default, keep the ones you like, and profile those. You will have your own numbers within a month, and they will be better than anything you could have picked at the start.
-
-The method is the product. The numbers are just what the method produced for one person, once.
-
-## Step 2: Measure it
-
-```
-python3 measure.py --profile best1.md best2.md best3.md
-```
-
-This writes `my-benchmark.json`: your mean sentence length, your paragraph length, your hedge and emphasis rates, how often you ask questions, how many named things you use. From then on:
-
-```
-python3 measure.py draft.md --mode mine
-```
-
-Scores any draft against your own writing rather than against a generic ideal.
-
-Expect surprises. Most people's sentences are longer than they think, and most AI drafts come back far shorter than the person's real writing. That single gap accounts for a lot of the "this doesn't sound like me" feeling.
-
-## Step 3: Work in three stages
-
-Not one. Asking for a finished article in one pass is why AI writing comes back generic: the model has to invent structure, content and polish simultaneously, and it reaches for its defaults on all three.
-
-**Stage 1 — the raw draft.** Record a voice note explaining your subject the way you would explain it to a friend. Transcribe it. **That transcript is the draft.** The AI's job is to clean it up: fix grammar, repair false starts, cut the repetitions that only exist because you were speaking, and smooth the transitions. Nothing else.
-
-The test: a Stage 1 draft that is shorter than your transcript has failed. Speech cleaned into prose normally runs slightly longer, because loose clauses become grammatical ones.
-
-**Stage 2 — the cut.** Now ask what the article is actually about, and which parts are competing with that. Most first drafts contain two articles. Have the AI list the threads it would remove and why, show you the version without them, and leave the decision to you.
-
-Where does the cut material go? Post it as a comment under your own article. Readers who want it will find it, and the piece itself stays focused. This is better than deleting and better than keeping.
-
-**Stage 3 — the final, scored.** The cohesive version, with the rubric filled in. You should be able to read the scores and know whether to publish without rereading the draft.
-
-## Step 4: Score it
-
-Run the rubric. If something is out of band, the fixes are mechanical:
+With nothing set up, that scores against `default-benchmark.json`, a general band for long-form personal writing. It will keep you out of the obvious traps while you find your own voice.
 
 | Out of band | Fix |
 |---|---|
 | Sentences too short | Joins, not rewrites. Replace a full stop with *and*, *because*, *so*, *since*. Change nothing else. |
 | Paragraphs too short | The AI broke them up. Ask it to restore your paragraphing and change no words. |
-| Too few named things | It diluted. Go back to your transcript and reinstate every name, figure and date. |
+| Too few named things | It diluted. Go back to the transcript and reinstate every name, figure and date. |
 | Reads tentative | It kept the hedges and dropped the emphasis. Both belong. |
 | Reads arrogant | The reverse. |
-| Shorter than the transcript | It condensed. Reject and start again. |
+| Ideas missing | Run the tick-off check in Step 4. |
+
+## Step 7, eventually: your own numbers
+
+Once you have three pieces you are proud of:
+
+```
+python3 measure.py --profile best1.md best2.md best3.md
+python3 measure.py draft.md --mode mine
+```
+
+That replaces the general default with your own measurements, and from then on the AI is aiming at you rather than at a reasonable middle.
+
+**Do not try to do this on day one.** You will not have the three pieces, and picking someone else's writing as your benchmark too early just makes you a copy of them. Write a few things with the default, keep the ones that feel right, profile those.
 
 ---
 
 # The craft rules
 
-These hold for most writers, whatever the voice. Adjust what does not suit you, but know what you are adjusting.
+These hold for most writers. Adjust what does not suit you, but know what you are adjusting.
 
 ## Structure
 
@@ -107,13 +223,13 @@ This is the single biggest difference between writing that persuades and writing
 
 ## Evidence
 
-**Specific beats general, always.** Not "a significant delivery fee" but "₦300". Not "a leading platform" but the name. Not "several years" but "eight years". Vagueness is the single clearest signal that a draft has been through a machine.
+**Specific beats general, always.** Not "a significant fee" but the number. Not "a leading platform" but the name. Not "several years" but "eight years". Vagueness is the single clearest signal that a draft has been through a machine.
 
-**Count your named things.** Open the draft and count the distinct names, figures, dates and places in it. Fewer than about fifteen in two thousand words and the piece is abstract, however long it is. This catches a kind of hollowing-out that word count cannot see.
+**Count your named things.** Open the draft and count the distinct names, figures, dates and places in it. Fewer than about fifteen in two thousand words and the piece is abstract, however long it is. This catches a hollowing-out that word count cannot see.
 
 **Lived evidence before cited evidence.** Something you saw outranks something you read. Reach for an outside authority only to reinforce a point already standing on your own ground, never to build one.
 
-**Never let an AI invent a detail.** If a fact is missing it should ask you or leave a gap. A fabricated specific in your voice is worse than no specific at all, and it is the thing most likely to end up embarrassing you in public.
+**Never let an AI invent a detail.** If a fact is missing it should ask you or leave a gap.
 
 ## Explaining
 
@@ -129,9 +245,9 @@ Most writing advice says to be confident. That is wrong, or at least incomplete.
 
 **Intensifiers** (*of course, really, definitely, in fact*) do the opposite work, and you need both. A draft that keeps the hedges and loses the emphasis reads tentative from end to end. The movement between the two is most of what makes prose sound like a person thinking.
 
-**The rate depends on what you are doing.** Writing about what happened, you were there, so you can plant your feet. Writing about what is coming, nobody knows, so you soften. One worked example: a retrospective piece at 5.4 hedges per thousand words against a predictive piece at 15.8. Roughly a threefold difference, in the same voice, three months apart.
+**The rate depends on what you are doing.** Writing about what happened, you were there, so you can plant your feet. Writing about what is coming, nobody knows, so you soften. One worked example: a retrospective piece at 5.4 hedges per thousand words against a predictive piece at 15.8, in the same voice, three months apart.
 
-**Think versus believe.** A cheap and effective final pass. Use *I believe* for a position you could defend as something that might be proven right. Use *I think* for an opinion you accept may never be fact. Then go through the draft and sort every one. You will usually find several *I thinks* that are really beliefs, and promoting them removes hedging without flattening anything.
+**Think versus believe.** A cheap and effective final pass. Use *I believe* for a position you could defend as something that might be proven right. Use *I think* for an opinion you accept may never be fact. Then sort every one in the draft. You will usually find several *I thinks* that are really beliefs, and promoting them removes hedging without flattening anything.
 
 A belief verb plus a modal is not automatically a mistake. "I believe this is probably where it goes" carries conviction and keeps the door open at the same time.
 
@@ -139,7 +255,7 @@ A belief verb plus a modal is not automatically a mistake. "I believe this is pr
 
 ## Sentences and paragraphs
 
-Write to your own measured numbers if you have them, or to the shipped default if you do not. As orientation, one published long-form writer's figures:
+Write to your own measured numbers once you have them. As orientation, one published long-form writer's figures:
 
 | | |
 |---|---|
@@ -155,7 +271,7 @@ Most AI drafts come back at 14 to 16 words per sentence and 25 to 35 per paragra
 
 ## Punctuation
 
-**No em dashes.** Right or wrong, the em dash has become the single fastest way for a reader to decide a piece was machine-written. Models produce them constantly. Strip them all.
+**No em dashes.** Right or wrong, the em dash has become the fastest way for a reader to decide a piece was machine-written. Models produce them constantly. Strip them all.
 
 **Consider dropping en dashes too.** Same reasoning. An ellipsis or a comma does the job, and nobody suspects an ellipsis.
 
@@ -167,7 +283,7 @@ Most AI drafts come back at 14 to 16 words per sentence and 25 to 35 per paragra
 
 ## Lists and rhythm
 
-**Vary the length of your lists.** Three-item lists feel satisfying, which is exactly why they are everywhere in marketing copy and in AI output. Paragraph after paragraph of tricolons is one of the loudest tells there is. Write two items when you have two, four when you have four. Let the content decide.
+**Vary the length of your lists.** Three-item lists feel satisfying, which is exactly why they are everywhere in marketing copy and in AI output. Paragraph after paragraph of tricolons is one of the loudest tells there is. Write two items when you have two, four when you have four.
 
 **Prose does the work.** Do not break into bullets because a section would scan better. Bullets in a personal essay are a confession that the argument was not built.
 
@@ -181,7 +297,7 @@ The common mistake is titling the article after its most dramatic ingredient rat
 
 # The AI tell checklist
 
-Strip these before publishing. They are not bad words in themselves; they are simply over-represented in machine output to the point of being diagnostic.
+Strip these before publishing. They are not bad words in themselves; they are over-represented in machine output to the point of being diagnostic.
 
 **Words:** delve, leverage, foster, elevate, spearhead, acumen, underpin, unprecedented, transformative, game-changing, ecosystem (standing in for something specific), landscape, realm, tapestry, testament.
 
@@ -199,23 +315,25 @@ Strip these before publishing. They are not bad words in themselves; they are si
 |---|---|---|
 | Reads well but is not yours | The AI wrote its own argument in your register | The worst failure, and unfixable by editing. Go back to the transcript and ask which sentences came from you |
 | Reads fine but flat | It kept your argument and removed the specifics | Count the named things. Reinstate from the transcript |
+| Tidy but still rambles | You skipped Step 3 | Go back and agree a spine before drafting |
 | Choppy | It wrote to its defaults, not your numbers | Ask for joins only, nothing else changed |
 | Tentative throughout | Hedges kept, emphasis dropped | Ask for both counts; emphasis should be roughly half the hedges |
-| Shorter than your transcript | It condensed | Always a rejection |
-| Two articles in one | No Stage 2 | Ask what the piece is about in one sentence, then cut what is not that |
+| Ideas gone missing | It condensed | Ask it to tick off every idea in your transcript against the draft |
+| Two articles in one | No Step 5 | Ask what the piece is about in one sentence, then cut what is not that |
+| Sounds like a textbook, not like you | It over-corrected your English | Ask it to keep your sentence rhythm and your everyday words |
 | Dashes everywhere | Model default | Non-negotiable. Ask again |
 
 ---
 
-# The forty-minute setup
+# The short version
 
-1. Pick three pieces you would be proud to have written. **No three pieces? Skip to 3, the default covers you.**
-2. Run `measure.py --profile` on them.
-3. Paste `PROMPT.md` into your AI's custom instructions, project, or Gem. It arrives with the default numbers already filled in; swap yours in once you have them.
-4. Attach your benchmark pieces as files, if you have any.
-5. Record a voice note about something you actually want to say.
-
-Then every article after that is a voice note and one message.
+1. Pick a shape.
+2. Talk, out loud, with the specifics in.
+3. Make it find the spine and show you, before it writes.
+4. Draft. Your content is sacred, your order is not.
+5. Cut the second article into the comments.
+6. Score it.
+7. After a few pieces, profile your own writing and aim at that.
 
 ---
 
